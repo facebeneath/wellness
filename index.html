@@ -72,10 +72,12 @@
 
     <link rel="manifest" href="/site.webmanifest" />
 
-    <link rel="stylesheet" href="styles.css?v=1.42" />
+    <link rel="stylesheet" href="styles.css?v=1.44" />
+    <link rel="stylesheet" href="parallax.css?v=1.0" />
     <link rel="stylesheet" href="floating-share.css?v=1.4" />
     <link rel="stylesheet" href="cookie-consent.css?v=1.2" />
     <script src="script.js?v=1.42" defer></script>
+    <script src="parallax.js?v=1.0" defer></script>
     <script src="floating-share.js?v=1.4" defer></script>
     <script src="cookie-consent.js?v=1.5" defer></script>
 
@@ -294,6 +296,25 @@
       </article>
     </section>
 
+    <section
+      class="parallax-section"
+      data-depth="0.2"
+      style="--parallax-image: url(&quot;mas.jpg&quot;)"
+      aria-label="Premium parallax Abschnitt"
+    >
+      <div class="parallax-media" aria-hidden="true"></div>
+      <div class="parallax-inner">
+        <div class="parallax-content">
+          <span class="parallax-kicker">Wellness Atmosphaere</span>
+          <h2>Ruhe, Waerme und tiefe Entspannung</h2>
+          <p>
+            Sanfte Bildwelt und ruhige Uebergaenge spiegeln die Wirkung einer
+            professionellen Massagebehandlung wider.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section class="benefits scroll-reveal">
       <h2>Warum Wellness bei Igor?</h2>
       <div class="benefit-grid">
@@ -367,12 +388,19 @@
       <p class="equipment-hero-text">
         Eine Massage-Erfahrung, die dein Gleichgewicht zurückbringt
       </p>
-      <img
-        src="masaza.jpg"
-        alt="Entspannende Massage"
-        class="equipment-hero-img"
-        loading="lazy"
-      />
+      <div class="equipment-hero-media">
+        <video
+          class="equipment-hero-img"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Entspannende Massage"
+        >
+          <source src="masaza.mp4" type="video/mp4" />
+        </video>
+      </div>
     </section>
 
     <section class="equipment scroll-reveal">
@@ -417,6 +445,25 @@
       >
         Verfuegbarkeit pruefen
       </a>
+    </section>
+
+    <section
+      class="parallax-section parallax-compact"
+      data-depth="0.14"
+      style="--parallax-image: url(&quot;sunrise1.jpg&quot;)"
+      aria-label="Parallax Markenmoment"
+    >
+      <div class="parallax-media" aria-hidden="true"></div>
+      <div class="parallax-inner">
+        <div class="parallax-content">
+          <span class="parallax-kicker">Massage Erlebnis</span>
+          <h2>Spürbare Regeneration für Körper und Geist</h2>
+          <p>
+            Dunkles Overlay und dezente Tiefe schaffen Fokus auf Ihre Erholung,
+            ohne den Inhalt zu überladen.
+          </p>
+        </div>
+      </div>
     </section>
 
     <section class="faq scroll-reveal">
@@ -600,10 +647,25 @@
         </div>
       </div>
     </section>
-    <div class="testimonial-arrows">
-      <button id="prevTestimonial" aria-label="Previous">‹</button>
-      <button id="nextTestimonial" aria-label="Next">›</button>
-    </div>
+
+    <section
+      class="parallax-section parallax-final-mobile-m1"
+      data-depth="0.18"
+      style="--parallax-image: url(&quot;m2.jpg&quot;)"
+      aria-label="Parallax finaler Abschnitt"
+    >
+      <div class="parallax-media" aria-hidden="true"></div>
+      <div class="parallax-inner">
+        <div class="parallax-content">
+          <span class="parallax-kicker">Ganzheitliches Wohlbefinden</span>
+          <h2>Beweglichkeit, Balance und neue Energie</h2>
+          <p>
+            Der stationaere Hintergrund sorgt fuer ruhige Tiefe, waehrend Ihre
+            Wellness-Inhalte modern und elegant praesentiert werden.
+          </p>
+        </div>
+      </div>
+    </section>
 
     <div class="full-line"></div>
 

@@ -7,7 +7,7 @@
 }
 
 :root {
-  --bg-main: #e2d6c1;
+  --bg-main: #e2d0c1;
   --bg-soft: #efe6db;
   --bg-deep: #1f3b34;
   --accent: #c6a36b;
@@ -560,6 +560,25 @@ nav a.nav-back:hover {
   font-weight: 500;
   margin: 0 auto 16px;
   max-width: 760px;
+}
+
+.equipment-hero-media {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.equipment-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.14) 0%,
+    rgba(0, 0, 0, 0.26) 100%
+  );
+  border-radius: 22px;
+  pointer-events: none;
 }
 
 .equipment-hero-img {

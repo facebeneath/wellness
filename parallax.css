@@ -1,0 +1,249 @@
+:root {
+  --parallax-vh: 1vh;
+}
+
+.parallax-section {
+  --parallax-overlay: linear-gradient(
+    180deg,
+    rgba(7, 11, 16, 0.78) 0%,
+    rgba(7, 11, 16, 0.32) 48%,
+    rgba(7, 11, 16, 0.84) 100%
+  );
+  --parallax-overlap: clamp(78px, 11vh, 142px);
+  position: relative;
+  width: 100%;
+  min-height: clamp(
+    calc(var(--parallax-vh, 1vh) * 170),
+    calc(var(--parallax-vh, 1vh) * 190),
+    calc(var(--parallax-vh, 1vh) * 230)
+  );
+  margin: 0;
+  isolation: isolate;
+  overflow: clip;
+  color: #f7f8fa;
+  z-index: 1;
+}
+
+.parallax-media {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: calc(var(--parallax-vh, 1vh) * 100);
+  background-image: var(--parallax-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  transform: none;
+  will-change: opacity;
+  filter: saturate(1.02) contrast(1.05);
+  opacity: 0.88;
+  transition: opacity 0.9s ease;
+  z-index: 1;
+}
+
+.parallax-section.is-active .parallax-media {
+  opacity: 1;
+}
+
+.parallax-section::before,
+.parallax-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.parallax-section::before {
+  top: 0;
+  bottom: 0;
+  background: var(--parallax-overlay);
+}
+
+.parallax-section::after {
+  bottom: 0;
+  height: clamp(88px, 17vh, 165px);
+  background: linear-gradient(
+    180deg,
+    rgba(226, 208, 193, 0) 0%,
+    rgba(226, 208, 193, 0.86) 70%,
+    rgba(226, 208, 193, 1) 100%
+  );
+}
+
+.parallax-inner {
+  position: relative;
+  z-index: 3;
+  width: min(1100px, 92%);
+  margin: calc(var(--parallax-vh, 1vh) * -100) auto 0;
+  min-height: clamp(170vh, 190vh, 230vh);
+  padding: clamp(34vh, 42vh, 52vh) 0 clamp(54vh, 62vh, 74vh);
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+
+.parallax-content {
+  max-width: 760px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.85s ease,
+    transform 0.85s ease;
+}
+
+.parallax-content.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.parallax-kicker {
+  display: inline-block;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #d5d9de;
+  margin-bottom: 14px;
+}
+
+.parallax-content h2 {
+  margin: 0 0 12px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+}
+
+.parallax-content p {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.93);
+  line-height: 1.7;
+}
+
+.parallax-section + section,
+.parallax-section + div,
+.parallax-section + main,
+.parallax-section + footer {
+  position: relative;
+  z-index: 6;
+  margin-top: calc(var(--parallax-overlap) * -1);
+}
+
+.parallax-section.parallax-compact {
+  min-height: clamp(150vh, 170vh, 205vh);
+}
+
+.parallax-section.parallax-compact .parallax-inner {
+  min-height: clamp(150vh, 170vh, 205vh);
+}
+
+@supports not (position: sticky) {
+  .parallax-media {
+    position: relative;
+    top: auto;
+    background-attachment: scroll;
+  }
+}
+
+body.parallax-fallback-scene .parallax-media {
+  background-attachment: scroll;
+}
+
+@media (max-width: 1024px) {
+  .parallax-section {
+    --parallax-overlap: clamp(64px, 10vh, 124px);
+    min-height: clamp(
+      calc(var(--parallax-vh, 1vh) * 158),
+      calc(var(--parallax-vh, 1vh) * 180),
+      calc(var(--parallax-vh, 1vh) * 210)
+    );
+  }
+
+  .parallax-media {
+    height: calc(var(--parallax-vh, 1vh) * 100);
+    transition: opacity 0.45s ease;
+  }
+
+  .parallax-inner {
+    width: min(1100px, 94%);
+    margin-top: calc(var(--parallax-vh, 1vh) * -100);
+    min-height: clamp(
+      calc(var(--parallax-vh, 1vh) * 158),
+      calc(var(--parallax-vh, 1vh) * 180),
+      calc(var(--parallax-vh, 1vh) * 210)
+    );
+    padding-top: clamp(34vh, 41vh, 50vh);
+    padding-bottom: clamp(52vh, 60vh, 70vh);
+  }
+
+  .parallax-section + section,
+  .parallax-section + div,
+  .parallax-section + main,
+  .parallax-section + footer {
+    margin-top: calc(var(--parallax-overlap) * -1);
+  }
+
+  .parallax-section::after {
+    height: clamp(76px, 14vh, 140px);
+  }
+
+  .parallax-content h2 {
+    font-size: clamp(1.8rem, 4.1vw, 2.85rem);
+  }
+
+  .parallax-content p {
+    font-size: clamp(0.98rem, 1.95vw, 1.15rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .parallax-section {
+    --parallax-overlap: clamp(56px, 8.8vh, 102px);
+    min-height: clamp(
+      calc(var(--parallax-vh, 1vh) * 148),
+      calc(var(--parallax-vh, 1vh) * 168),
+      calc(var(--parallax-vh, 1vh) * 196)
+    );
+  }
+
+  .parallax-inner {
+    width: min(1100px, calc(100% - 22px));
+    min-height: clamp(
+      calc(var(--parallax-vh, 1vh) * 148),
+      calc(var(--parallax-vh, 1vh) * 168),
+      calc(var(--parallax-vh, 1vh) * 196)
+    );
+    padding-top: clamp(31vh, 37vh, 45vh);
+    padding-bottom: clamp(46vh, 54vh, 64vh);
+  }
+
+  .parallax-content h2 {
+    font-size: clamp(1.65rem, 5.7vw, 2.3rem);
+  }
+
+  .parallax-content p {
+    font-size: clamp(0.93rem, 3.2vw, 1.06rem);
+  }
+
+  .parallax-final-mobile-m1 {
+    --parallax-image: url("m1.jpg") !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parallax-media,
+  .parallax-content {
+    transition: none;
+    transform: none;
+  }
+
+  .parallax-content {
+    opacity: 1;
+  }
+}
