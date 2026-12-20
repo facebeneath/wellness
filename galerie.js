@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   const lightbox = document.getElementById("lightbox");
+  if (!lightbox) return;
   const lightboxImg = document.getElementById("lightbox-img");
   const lightboxCaption = document.getElementById("lightbox-caption");
   const closeBtn = document.querySelector(".close");
@@ -56,6 +57,7 @@ const menuImagesByHref = {
   "galerie.html": "galery.jpg",
   "zertifikate.html": "zertifikat.jpg",
   "uber-mich.html": "forrest.webp",
+  "mobile-massage-regensburg.html": "m1.jpg",
 };
 
 const isMobileMenu = () => window.matchMedia("(max-width: 1024px)").matches;

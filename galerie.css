@@ -524,6 +524,75 @@ nav a:hover {
   margin-bottom: 16px;
 }
 
+.local-content-grid {
+  width: min(1000px, 92%);
+  margin: 0 auto 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.local-content-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.local-content-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.service-area-image {
+  display: block;
+  width: min(900px, 100%);
+  aspect-ratio: 16 / 7;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 18px auto 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.local-content-card h3 {
+  color: var(--bg-deep);
+  margin-bottom: 10px;
+  font-size: 1.12rem;
+}
+
+.local-content-card p,
+.local-content-card li {
+  color: var(--text-soft);
+  line-height: 1.72;
+}
+
+.local-content-card ul {
+  list-style-position: inside;
+}
+
+.district-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.district-list span {
+  padding: 8px 12px;
+  border: 1px solid rgba(31, 59, 52, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--bg-deep);
+  font-size: 0.92rem;
+}
+
 .back-link {
   display: flex;
   justify-content: center;
