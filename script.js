@@ -2,7 +2,7 @@ const pages = {
   relax: {
     title: "Relaxmassage",
     price: "30 min — 25€ · 60 min — 50€",
-    desc: `Sanfte und beruhigende Ganzkörpermassage. Sie ist ideal zur Entspannung nach einem stressigen Tag, reduziert Verspannungen und verbessert den Schlaf. Enthält sanfte Dehnungstechniken und individuell angepassten Druck.`,
+    desc: `Sanfte und beruhigende Ganzkörpermassage. Sie ist ideal zur Entspannung nach einem stressigen Tag, kann Verspannungen lösen und die Entspannung fördern. Die Dehntechniken und der Druck werden individuell angepasst.`,
     image: "relax.jpg",
     features: [],
   },

@@ -301,6 +301,7 @@ nav a.nav-back:hover {
   color: var(--bg-deep);
   margin-bottom: 6px;
   white-space: nowrap;
+  text-align: center;
 }
 
 .hero-badge {
@@ -316,6 +317,10 @@ nav a.nav-back:hover {
   margin-bottom: 16px;
 }
 
+.hero-content {
+  text-align: center;
+}
+
 .hero-lead {
   color: var(--text-soft);
   font-size: clamp(1.05rem, 2.8vw, 1.25rem);
@@ -326,6 +331,7 @@ nav a.nav-back:hover {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   margin-bottom: 28px;
 }
@@ -364,6 +370,7 @@ nav a.nav-back:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 16px;
+  justify-items: center;
 }
 
 .hero-meta-mobile {
@@ -378,6 +385,7 @@ nav a.nav-back:hover {
   padding: 16px;
   box-shadow: var(--shadow-soft);
   text-align: center;
+  width: 100%;
 }
 
 .hero-meta span {
@@ -1574,6 +1582,30 @@ footer .footer-link:hover {
     border-radius: 20px;
   }
 
+  .holiday-banner {
+    margin: 0 auto 18px;
+  }
+
+  .holiday-notice {
+    max-width: 100%;
+    margin: 0;
+    padding: 13px 14px;
+  }
+
+  .holiday-notice .holiday-main {
+    font-size: 0.98rem;
+  }
+
+  .holiday-notice .holiday-extra {
+    font-size: 0.92rem;
+  }
+
+  .holiday-notice .holiday-dates {
+    display: block;
+    width: fit-content;
+    margin: 6px auto;
+  }
+
   .social-buttons {
     margin: 50px auto 40px;
     gap: 18px;
@@ -1641,6 +1673,30 @@ footer .footer-link:hover {
     font-family: "Amarillo", sans-serif !important;
     font-size: 1.65rem;
     text-align: center;
+  }
+
+  .holiday-notice {
+    font-size: 0.95rem;
+    border-left-width: 4px;
+    border-radius: 14px;
+  }
+
+  .holiday-notice strong {
+    font-size: 1.06rem;
+  }
+
+  .holiday-notice .holiday-main {
+    font-size: 0.93rem;
+  }
+
+  .holiday-notice .holiday-extra {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .holiday-notice .holiday-dates {
+    font-size: 0.95rem;
+    padding: 2px 9px;
   }
 
   .map-wrapper {
